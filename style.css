@@ -3370,3 +3370,12 @@ hr {
 
 
 
+@media (max-width: 700px) {
+
+    .side-menu a {
+        width: 14.28% !important;
+        min-width: 0 !important;
+        font-size: 9px !important;
+    }
+
+}
